@@ -1,6 +1,6 @@
 #Basics
 
-This wiki page covers some of the features of Arden Syntax, a DSL for modelling computer-interpretable guidelines (CIGs).
+This wiki page covers some of the features of Arden Syntax for Medical Logic Modules (MLMs), a DSL for modelling computer-interpretable guidelines (CIGs).
 
 ## Sample Medical Logic Module (MLM)
     maintenance:
