@@ -86,7 +86,7 @@ Slots that are not required may be left blank. These are `institution`, `author`
 
 The library category contains metadata that allows categorize the MLM and to put it in context of scientific research.
 
-The slots are purpose, explanation, keywords, citations and, optionally, links. All of these fields may be left blank if the information is not available.
+The slots are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank if the information is not available.
 
 ###Knowledge category
 
