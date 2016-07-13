@@ -70,17 +70,17 @@ The categories make up the top level of the MLM structure as presented in the fo
 
 The maintenance category contains general metadata about the MLM such as author, date of creation, title, etc.
 
-In the sample MLM, the metadata consists of title, mlmname, arden version requirement, institution, author, specialist, date and validation slots. Many of these slots are self-explanatory.
+In the sample MLM, the metadata consists of `title`, `mlmname`, `arden` version requirement, `institution`, `author`, `specialist`, `date` and `validation` slots. Many of these slots are self-explanatory.
 
 For mlmname only letters, digits and underscores are allowed (no spaces).
 For validation the valid values are:
 
-* production - MLM is production ready
-* research - MLM is for research purposes
-* testing - MLM is used for debugging and sharing
-* expired - MLM is no longer in use
+* `production` - MLM is production ready
+* `research` - MLM is for research purposes
+* `testing` - MLM is used for debugging and sharing
+* `expired` - MLM is no longer in use
 
-Slots that are not required may be left blank. These are institution, author and specialist.
+Slots that are not required may be left blank. These are `institution`, `author` and `specialist`.
 
 ###Library category
 
