@@ -3,7 +3,7 @@
 This wiki page covers some of the features of Arden Syntax, a DSL for modelling computer-interpretable guidelines (CIGs).
 
 ## Sample Medical Logic Module (MLM)
-maintenance:
+    maintenance:
       title: Blood pressure check;;
       mlmname: blood_pressure;;
       arden: Version 2.1;;  version: 1.02;;
