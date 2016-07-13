@@ -93,15 +93,15 @@ The slots are `purpose`, `explanation`, `keywords`, `citations` and, optionally,
 This is where the actual code goes.
 The Knowledge category consists of the slots:
 
-* type - This is always data-driven
-* data - In this slot, data may be read from a database or initialized from constants
-* evoke - This slot tells when the MLM should be triggered. At the moment this is not implemented in Arden2ByteCode
-* logic - This slots contains program logic needed to make a decision. It can either conclude to false or to true.
-* action - If the logic slot concludes true, this slot is executed. Mostly, a message is printed out in this slot, like, in the above example “Your blood pressure is too high”.
+* `type` - This is always `data-driven`
+* `data` - In this slot, data may be read from a database or initialized from constants
+* `evoke` - This slot tells when the MLM should be triggered. At the moment this is not implemented in Arden2ByteCode
+* `logic` - This slots contains program logic needed to make a decision. It can either conclude to `false` or to `true`.
+* `action` - If the `logic` slot concludes `true`, this slot is executed. Mostly, a message is printed out in this slot, like, in the above example “Your blood pressure is too high”.
 			
 ###Data slot
 In this slot, variables may be initialized from external data.
-Variables don’t have to be declared. You can just set them with the := operator. But note that you should set variables before reading from them.
+Variables don’t have to be declared. You can just set them with the `:=` operator. But note that you should set variables before reading from them.
 Variable specifiers are not case sensitive. They have to begin with a letter and may contain digits and underscores in the subsequent characters.
 
 In the introductory example, the data slot contains the following read statement:
@@ -109,7 +109,7 @@ In the introductory example, the data slot contains the following read statement
     systolic_blood_pressure := read last
       {systolic blood pressure};
 
-It is supposed to read a list of blood pressure values and take the last one of these values as denoted by the last operator.
+It is supposed to read a list of blood pressure values and take the last one of these values as denoted by the `last` operator.
 Another example would be:
 
     (systolic_blood_pressure, pulse) := read last 3 from
@@ -120,9 +120,9 @@ This example reads the last three values of each of the two different data rows 
 ###Logic slot
 
 In this slot, computations are done in order to make a decision.
-If a conclude true; statement is executed during this section, the action slot is run in order to inform the user about the results of the MLM. Accordingly, on conclude false;, the action slot will not be executed.
+If a `conclude true`; statement is executed during this section, the `action` slot is run in order to inform the user about the results of the MLM. Accordingly, on `conclude false`;, the `action` slot will not be executed.
 
-In the sample MLM blood_pressure it is being checked if the systolic blood pressure exceeds the common threshold:
+In the sample MLM `blood_pressure` it is being checked if the systolic blood pressure exceeds the common threshold:
 
     if (systolic_blood_pressure >= systolic_pressure_threshold) then
       conclude true;
@@ -132,7 +132,7 @@ In the sample MLM blood_pressure it is being checked if the systolic blood press
 
 ###Action slot
 
-The action slot contains the actions that need to be taken if the conditions of the logic slot are met.
+The `action` slot contains the actions that need to be taken if the conditions of the logic slot are met.
 This could be:
 
 * Printing a notification message on the screen
@@ -147,4 +147,4 @@ In the introductory example, a message is printed on STDOUT.
 	      at stdout_dest;
     ;;
 
-The destination stdout_dest has been previously declared in the data slot. It could be an e-mail destination as well.
+The destination `stdout_dest` has been previously declared in the `data` slot. It could be an e-mail destination as well.
