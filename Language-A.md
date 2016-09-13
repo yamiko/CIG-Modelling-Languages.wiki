@@ -1,8 +1,8 @@
 #Basics
 
-This wiki page covers some of the features of Arden Syntax for Medical Logic Modules (MLMs), a DSL for modelling computer-interpretable guidelines (CIGs).
+This wiki page covers some of the features of Language A, a DSL for modelling computer-interpretable guidelines (CIGs) using medical logic modules (MLMs).
 
-## Sample Medical Logic Module (MLM)
+## Sample CIG in Language A
     maintenance:
       title: Blood pressure check;;
       mlmname: blood_pressure;;
