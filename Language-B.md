@@ -1,6 +1,6 @@
 #Basics
 
-This wiki page covers some of the features of FCIG, a DSL for modelling computer-interpretable guidelines (CIGs).
+This wiki page covers some of the features of Language B, a DSL for modelling computer-interpretable guidelines (CIGs).
 
 ## Sample CIG in FCIG
     * Patient not on ART */	
