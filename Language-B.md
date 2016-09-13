@@ -2,7 +2,7 @@
 
 This wiki page covers some of the features of Language B, a DSL for modelling computer-interpretable guidelines (CIGs).
 
-## Sample CIG in FCIG
+## Sample CIG in Language B
     * Patient not on ART */	
     Condition not_on_ART:
         'On ART' is No
