@@ -47,8 +47,8 @@ This wiki page covers some of the features of Language B, a DSL for modelling co
      		child_from_5_years 
 	    Actions flag_eligible_for_ART			
 	
-## FCIG CIG Structure
-A CIG in FCIG consists of three parts or types of language constructs namely: _Condition_, _Action_ and _Recommendation_. These language constructs form the top level structure of a CIG.
+## Language B CIG Structure
+A CIG in Language B consists of three parts or types of language constructs namely: _Condition_, _Action_ and _Recommendation_. These language constructs form the top level structure of a CIG.
 
 ###Condition
 
