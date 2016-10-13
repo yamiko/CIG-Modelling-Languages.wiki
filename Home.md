@@ -5,3 +5,17 @@ Clinical Guideline Modelling Languages Experiment
 2. Listen to the procedure for the experiment
 
 3. Go through the tutorial for language A [here.](https://github.com/yamiko/CIG-Modelling-Languages/wiki/Language-A)
+
+4. Perform experiment 1 from the printout that you have been given
+
+5. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSdtv2vnW6CvIetK27piJz38hFQZIJrkpla5eXJqjv5wyJYoow/viewform)
+
+6. Rest for 5 minutes
+
+3. Go through the tutorial for language B [here.](https://github.com/yamiko/CIG-Modelling-Languages/wiki/Language-B)
+
+7. Perform experiment 2 from the printout that you have been given
+
+8. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSdtv2vnW6CvIetK27piJz38hFQZIJrkpla5eXJqjv5wyJYoow/viewform)
+
+
