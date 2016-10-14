@@ -8,7 +8,7 @@ Clinical Guideline Modelling Languages Experiment
 
 4. Perform experiment 1 from the printout that you have been given
 
-5. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSdtv2vnW6CvIetK27piJz38hFQZIJrkpla5eXJqjv5wyJYoow/viewform)
+5. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSdENvbxg-g9UoLf9nlWxVLmxY0Ig1prnrAbpbaJ7XUrVvv0yg/viewform)
 
 6. Rest for 5 minutes
 
@@ -16,6 +16,6 @@ Clinical Guideline Modelling Languages Experiment
 
 7. Perform experiment 2 from the printout that you have been given
 
-8. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSdtv2vnW6CvIetK27piJz38hFQZIJrkpla5eXJqjv5wyJYoow/viewform)
+8. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSf0e0qQDZlaXaZzjnw2DbtOGykqJoTUtitZAuzQAoAPBrtn8A/viewform)
 
 
