@@ -16,6 +16,6 @@ Clinical Guideline Modelling Languages Experiment
 
 7. Perform experiment 2 from the printout that you have been given
 
-8. Evaluate language A by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSf0e0qQDZlaXaZzjnw2DbtOGykqJoTUtitZAuzQAoAPBrtn8A/viewform)
+8. Evaluate language B by answering a questionnaire [here.](https://docs.google.com/forms/d/e/1FAIpQLSf0e0qQDZlaXaZzjnw2DbtOGykqJoTUtitZAuzQAoAPBrtn8A/viewform)
 
 
