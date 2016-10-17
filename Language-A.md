@@ -24,8 +24,9 @@ This wiki page covers some of the features of Language A, a DSL for modelling co
 
       data:
 	    /* read the blood pressure */
+            /* the value in braces is specific to your runtime environment */
 	    systolic_blood_pressure := read last
-	      {systolic blood pressure}; /* the value in braces is specific to your runtime environment */
+	      {systolic blood pressure}; 
 	    /* If the height is larger than height_threshold, output a message */
 	    systolic_pressure_threshold := 140; 
 	    stdout_dest := destination
