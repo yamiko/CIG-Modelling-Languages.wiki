@@ -84,7 +84,7 @@ Slots that are not required may be left blank. These are `institution`, `author`
 
 ###Library category
 
-The library category contains metadata that allows categorize the MLM and to put it in context of scientific research.
+The library category contains metadata that allows one to categorize the MLM and to put it in context of scientific research.
 
 The slots are `purpose`, `explanation`, `keywords`, `citations` and, optionally, `links`. All of these fields may be left blank if the information is not available.
 
@@ -148,3 +148,11 @@ In the introductory example, a message is printed on STDOUT.
     ;;
 
 The destination `stdout_dest` has been previously declared in the `data` slot. It could be an e-mail destination as well.
+
+## CIG Editing in Eclipse
+
+The following smart editing features may be useful:
+* Use Outline panel to move between  a program's outline and editing windows
+* CTRL + SPACE BAR to get an auto-completion suggestion
+* CTRL + Click to jump between a sub-element and its parent definition
+* Hover over an element to get a description over the element
