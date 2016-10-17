@@ -89,3 +89,11 @@ A `Recommendation` begins with the Recommendation keyword followed by the name o
 	    Conditions not_on_ART, positive_rapid_HIV_test, advanced_to_severe_HIV,
      		child_from_5_years 
 	    Actions flag_eligible_for_ART			
+
+## CIG Editing in Eclipse
+
+The following smart editing features may be useful:
+* Use Outline panel to move between  a program's outline and editing windows
+* CTRL + SPACE BAR to get an auto-completion suggestion
+* CTRL + Click to jump between a sub-element and its parent definition
+* Hover over an element to get a description over the element
