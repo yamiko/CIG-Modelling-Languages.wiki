@@ -1,6 +1,6 @@
 #Basics
 
-This wiki page covers some of the features of Language A, a DSL for modelling computer-interpretable guidelines (CIGs) using medical logic modules (MLMs).
+This wiki page covers some of the features of Language A, a domain-specific language (DSL) for modelling computer-interpretable guidelines (CIGs) using medical logic modules (MLMs).
 
 ## Sample CIG in Language A
     maintenance:
